@@ -3,8 +3,8 @@
   "short_name": "Gnedy",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#F4F6F9",
-  "theme_color": "#F4F6F9",
+  "background_color": "#08080A",
+  "theme_color": "#08080A",
   "icons": [
     {
       "src": "./icon-192.png",
