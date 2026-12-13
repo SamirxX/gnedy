@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gnedy-v6';
+const CACHE_NAME = 'gnedy-v7';
 const PRECACHE_URLS = [
   './',
   './index.html',

@@ -108,14 +108,12 @@
     content: ''; position: absolute; pointer-events: none; z-index: 0; border-radius: 50%;
   }
   #app::before {
-    width: 340px; height: 340px; top: -60px; left: -90px;
-    background: radial-gradient(circle, rgba(255, 255, 255, 0.085) 0%, rgba(255, 255, 255, 0.025) 45%, transparent 72%);
-    filter: blur(26px);
+    width: 380px; height: 380px; top: -70px; left: -100px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.025) 45%, transparent 72%);
   }
   #app::after {
-    width: 360px; height: 360px; bottom: 80px; right: -110px;
-    background: radial-gradient(circle, rgba(220, 224, 232, 0.065) 0%, rgba(255, 255, 255, 0.02) 48%, transparent 74%);
-    filter: blur(30px);
+    width: 400px; height: 400px; bottom: 70px; right: -120px;
+    background: radial-gradient(circle, rgba(220, 224, 232, 0.06) 0%, rgba(255, 255, 255, 0.02) 48%, transparent 74%);
   }
 
   .screen {
@@ -238,7 +236,6 @@
      ============================================================ */
   .neo-card {
     background: var(--glass-bg);
-    backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur);
     border-radius: var(--radius-card);
     border: 1px solid var(--glass-border);
     position: relative; overflow: hidden; transition: var(--transition);
@@ -258,7 +255,6 @@
     display: flex; align-items: center; justify-content: center; gap: 8px;
     padding: 14px 20px; min-height: 46px; border-radius: var(--radius-btn);
     background: var(--glass-bg-subtle);
-    backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
     border: 1px solid var(--glass-border);
     box-shadow: var(--glass-shadow-sm);
     color: var(--text-primary); font-size: 14px; font-weight: 700; cursor: pointer;
@@ -359,7 +355,7 @@
   }
   .reconfig-btn {
     font-size: 12px; font-weight: 800; color: var(--text-primary);
-    background: var(--glass-bg-subtle); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+    background: var(--glass-bg-subtle);
     border: 1px solid var(--glass-border);
     padding: 8px 14px; min-height: 44px; border-radius: var(--radius-inner); cursor: pointer;
     box-shadow: var(--glass-shadow-sm);
@@ -407,7 +403,7 @@
   }
   .muscle-filter-pill {
     display: inline-flex; align-items: center; gap: 6px; padding: 8px 15px; min-height: 44px;
-    background: var(--glass-bg-subtle); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+    background: var(--glass-bg-subtle);
     border: 1px solid var(--glass-border); box-shadow: var(--glass-shadow-sm); border-radius: var(--radius-pill);
     font-size: 13px; font-weight: 800; color: var(--text-secondary); cursor: pointer;
     white-space: nowrap; flex-shrink: 0; transition: var(--transition);
@@ -428,6 +424,7 @@
   .exercise-item {
     padding: 13px 12px 13px 14px; display: flex; align-items: center;
     justify-content: space-between; gap: 10px; border-radius: var(--radius-card);
+    content-visibility: auto; contain-intrinsic-size: auto 78px;
   }
   .exercise-item.done-today {
     border-color: var(--accent-green-border);
@@ -503,7 +500,7 @@
 
   .log-sets { display: flex; flex-direction: column; gap: 10px; }
   .set-card {
-    background: var(--glass-bg); backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur);
+    background: var(--glass-bg);
     border: 1px solid var(--glass-border);
     border-radius: var(--radius-card); padding: 12px;
     display: flex; flex-direction: column; gap: 9px; box-shadow: var(--glass-shadow);
@@ -553,7 +550,6 @@
   }
   .log-textarea {
     width: 100%; min-height: 78px; background: var(--glass-bg-subtle);
-    backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
     border: 1.5px solid var(--border-input); box-shadow: var(--glass-shadow-sm);
     border-radius: var(--radius-card); padding: 14px; color: var(--text-primary);
     font-family: inherit; font-size: 14px; font-weight: 600; outline: none; resize: none;
@@ -563,7 +559,7 @@
   /* CARDIO */
   .cardio-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .cardio-box {
-    background: var(--glass-bg); backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur);
+    background: var(--glass-bg);
     border: 1px solid var(--glass-border);
     border-radius: var(--radius-card); padding: 14px; box-shadow: var(--glass-shadow);
   }
@@ -580,7 +576,7 @@
      ============================================================ */
   .analytics-summary { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 0 20px 18px; }
   .analytics-stat {
-    background: var(--glass-bg); backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur);
+    background: var(--glass-bg);
     border: 1px solid var(--glass-border);
     border-radius: var(--radius-card); padding: 14px 16px; box-shadow: var(--glass-shadow);
   }
@@ -601,7 +597,7 @@
   .prog-tabs { display: flex; gap: 8px; padding: 0 20px 12px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .prog-tab {
     padding: 8px 16px; min-height: 44px; display: inline-flex; align-items: center;
-    background: var(--glass-bg-subtle); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+    background: var(--glass-bg-subtle);
     border: 1px solid var(--glass-border); box-shadow: var(--glass-shadow-sm);
     border-radius: var(--radius-pill); font-size: 13px; font-weight: 800; color: var(--text-secondary);
     cursor: pointer; white-space: nowrap; flex-shrink: 0;
@@ -627,10 +623,11 @@
 
   .exercise-progress-list { display: flex; flex-direction: column; gap: 10px; padding: 0 20px 20px; }
   .exercise-progress-card {
-    background: var(--glass-bg); backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur);
+    background: var(--glass-bg);
     border: 1px solid var(--glass-border); border-radius: var(--radius-card);
     padding: 14px 16px; display: flex; align-items: center; justify-content: space-between;
     gap: 12px; cursor: pointer; box-shadow: var(--glass-shadow); transition: var(--transition);
+    content-visibility: auto; contain-intrinsic-size: auto 74px;
   }
   .exercise-progress-card:active { transform: scale(0.98); background: var(--glass-bg-strong); }
   .ep-left { display: flex; align-items: center; gap: 12px; min-width: 0; flex: 1; }
@@ -685,13 +682,13 @@
   .ep-detail-body { flex: 1; overflow-y: auto; padding: 20px; }
   .ep-detail-chart {
     height: 210px; position: relative; margin-bottom: 20px;
-    background: var(--glass-bg); backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur);
+    background: var(--glass-bg);
     border-radius: var(--radius-card); padding: 14px; border: 1px solid var(--glass-border);
     box-shadow: var(--glass-shadow);
   }
   .ep-detail-stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 20px; }
   .ep-detail-stat {
-    background: var(--glass-bg); backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur);
+    background: var(--glass-bg);
     border: 1px solid var(--glass-border); border-radius: var(--radius-card);
     padding: 12px 8px; text-align: center; box-shadow: var(--glass-shadow);
   }
@@ -714,7 +711,7 @@
      ============================================================ */
   #screen-history .hist-header { padding: 8px 20px 16px; }
   .hist-list { padding: 0 20px; display: flex; flex-direction: column; gap: 14px; }
-  .hist-card { padding: 0; border-radius: var(--radius-card); border: 1px solid var(--glass-border); overflow: hidden; }
+  .hist-card { padding: 0; border-radius: var(--radius-card); border: 1px solid var(--glass-border); overflow: hidden; content-visibility: auto; contain-intrinsic-size: auto 108px; }
   .hist-summary { padding: 18px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: transparent; }
   .hist-date { font-size: 11.5px; font-weight: 800; color: var(--text-secondary); margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
   .hist-title { font-size: 19px; font-weight: 900; color: var(--text-primary); margin-bottom: 10px; letter-spacing: -0.02em; }
@@ -857,7 +854,6 @@
   /* Pro Logger: Overload Target Banner, Load Mode, Set Tags & Checkboxes */
   .overload-hint-card {
     background: linear-gradient(145deg, rgba(255, 255, 255, 0.10) 0%, rgba(52, 211, 153, 0.08) 45%, rgba(16, 18, 20, 0.85) 100%);
-    backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur);
     border: 1px solid var(--glass-border); box-shadow: var(--glass-shadow-sm); border-radius: var(--radius-card);
     padding: 12px 14px; display: flex; align-items: center; gap: 10px;
     font-size: 12.5px; font-weight: 600; color: var(--text-primary); line-height: 1.4;
@@ -871,7 +867,7 @@
 
   .logger-toolbar {
     display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
-    background: var(--glass-bg); backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur);
+    background: var(--glass-bg);
     border: 1px solid var(--glass-border); border-radius: var(--radius-card);
     padding: 10px 12px; box-shadow: var(--glass-shadow);
   }
@@ -1418,6 +1414,7 @@ const state = {
   analyticsExercise: null,
   workloadRange: '7d',
   histFilter: 'all',
+  histLimit: 25,
   histSelectedDate: null,
   histCalYear: new Date().getFullYear(),
   histCalMonth: new Date().getMonth(),
@@ -3081,12 +3078,14 @@ function shiftHistoryMonth(delta) {
 
 function selectHistoryCalendarDate(dateStr) {
   state.histSelectedDate = (state.histSelectedDate === dateStr) ? null : dateStr;
+  state.histLimit = 25;
   renderHistory();
 }
 
 function setHistoryFilter(f) {
   state.histFilter = f;
   state.histSelectedDate = null;
+  state.histLimit = 25;
   renderHistory();
 }
 
@@ -3139,7 +3138,21 @@ function renderHistory() {
   const filtersEl = document.getElementById('hist-filters');
   l.innerHTML = '';
 
-  const allSessionsAsc = DB.logs().filter(x => x.type === 'session_complete').sort((a, b) => a.date.localeCompare(b.date));
+  const allLogs = DB.logs();
+  const logsBySessionKey = new Map();
+  const allSessionsAsc = [];
+  for (let i = 0; i < allLogs.length; i++) {
+    const x = allLogs[i];
+    if (x.type === 'session_complete') {
+      allSessionsAsc.push(x);
+    } else {
+      const k = `${x.date}|${x.routineId}`;
+      let bucket = logsBySessionKey.get(k);
+      if (!bucket) { bucket = []; logsBySessionKey.set(k, bucket); }
+      bucket.push(x);
+    }
+  }
+  allSessionsAsc.sort((a, b) => a.date.localeCompare(b.date));
 
   // If user opens History and calendar is on a month with no sessions, jump to most recent session month once
   if (!state._histCalInitialized && allSessionsAsc.length > 0) {
@@ -3187,9 +3200,11 @@ function renderHistory() {
   }
 
   const prefUnit = DB.bw().unit || 'kg';
+  const limit = state.histLimit || 25;
+  const visibleSessions = sessions.slice(0, limit);
 
-  sessions.forEach((s, idx) => {
-    const sessionLogs = DB.logs().filter(x => x.date === s.date && x.routineId === s.routineId && x.type !== 'session_complete');
+  visibleSessions.forEach((s, idx) => {
+    const sessionLogs = logsBySessionKey.get(`${s.date}|${s.routineId}`) || [];
     const elMap = {};
     sessionLogs.forEach(log => {
       if (!elMap[log.exercise]) elMap[log.exercise] = [];
@@ -3258,6 +3273,20 @@ function renderHistory() {
       </div>`;
     l.appendChild(card);
   });
+
+  if (sessions.length > visibleSessions.length) {
+    const remaining = sessions.length - visibleSessions.length;
+    const moreBtn = document.createElement('button');
+    moreBtn.type = 'button';
+    moreBtn.className = 'btn-secondary';
+    moreBtn.style.marginTop = '4px';
+    moreBtn.textContent = `Load More Sessions (${remaining} remaining)`;
+    moreBtn.onclick = () => {
+      state.histLimit = limit + 25;
+      renderHistory();
+    };
+    l.appendChild(moreBtn);
+  }
 }
 
 window.toggleHistDetails = function(index) {
