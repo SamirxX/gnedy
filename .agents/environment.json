@@ -1,0 +1,9 @@
+{
+  "install": "command -v python3 >/dev/null && command -v node >/dev/null && node --check sw.js && python3 -c 'import json, pathlib, re, subprocess; [json.loads(p.read_text(encoding=\"utf-8\")) for p in sorted(pathlib.Path(\".\").glob(\"*.json\"))]; html = pathlib.Path(\"index.html\").read_text(encoding=\"utf-8\"); scripts = [s for s in re.findall(r\"<script(?:\\s[^>]*)?>(.*?)</script>\", html, flags=re.S | re.I) if s.strip()]; assert scripts, \"No inline script found in index.html\"; [subprocess.run([\"node\", \"--check\", \"-\"], input=s, text=True, check=True) for s in scripts]; print(\"Gnedy environment ready: validated sw.js, index.html inline JS, and JSON files.\")'",
+  "terminals": [
+    {
+      "name": "dev-server",
+      "command": "python3 -m http.server 8000"
+    }
+  ]
+}
